@@ -1,7 +1,7 @@
 import java.util.*;
 import java.util.Scanner;
 
-public class RPG_game
+public class Dungeon_AdventureRPG
 {
     public static void main (String [] args){
         //SYstem Objects
